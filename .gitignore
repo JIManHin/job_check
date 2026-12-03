@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+.streamlit/secrets.toml
+st_run_*.txt
+st_health.txt
+*.log
+.env
+.DS_Store
+.ipynb_checkpoints/
+# 无关工具归档与 Git 安装残留
+HarnessForApplication/
+*.7z
+GitInstaller.exe
+git_*.txt
+crawler/logs/

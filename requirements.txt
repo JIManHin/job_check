@@ -1,0 +1,10 @@
+pydantic
+pdfplumber
+python-docx
+openai
+pytest
+streamlit
+plotly
+reportlab
+requests
+beautifulsoup4

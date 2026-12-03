@@ -1,0 +1,1077 @@
+[
+  {
+    "job_id": "job_001",
+    "title": "AI应用工程师",
+    "company_type": "大厂",
+    "required_skills": [
+      "Python",
+      "LLM",
+      "LangChain",
+      "Prompt工程",
+      "Git"
+    ],
+    "preferred_skills": [
+      "RAG",
+      "向量数据库",
+      "Docker",
+      "FastAPI"
+    ],
+    "min_education": "本科",
+    "min_experience": 1,
+    "description": "负责大模型应用落地：设计与开发基于 LLM 的智能问答与文档分析产品；构建 RAG 检索增强链路，优化召回与生成质量；编写高质量 Python 服务代码，与产品和算法团队协作迭代。要求熟悉主流大模型 API 与 LangChain 生态，有完整的 AI 应用项目经验。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_002",
+    "title": "推荐算法工程师",
+    "company_type": "大厂",
+    "required_skills": [
+      "Python",
+      "机器学习",
+      "深度学习",
+      "推荐系统",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Spark",
+      "TensorFlow",
+      "C++",
+      "A/B测试"
+    ],
+    "min_education": "硕士",
+    "min_experience": 2,
+    "description": "负责信息流推荐系统的召回、排序模型研发；基于用户行为数据进行特征工程与模型迭代，提升点击率与时长指标；参与在线 A/B 实验设计与效果分析。要求扎实的机器学习功底，熟悉至少一种深度学习框架，有大规模数据处理经验。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_003",
+    "title": "计算机视觉算法工程师",
+    "company_type": "创业公司",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "计算机视觉",
+      "深度学习",
+      "OpenCV"
+    ],
+    "preferred_skills": [
+      "目标检测",
+      "模型部署",
+      "TensorRT",
+      "C++"
+    ],
+    "min_education": "本科",
+    "min_experience": 0,
+    "description": "负责工业质检场景的图像算法研发：目标检测、缺陷分割模型的训练与调优；将模型部署到边缘设备并优化推理速度。接受优秀应届生，要求动手能力强，有图像分类或检测相关项目经验，熟悉 PyTorch 训练全流程。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_004",
+    "title": "NLP算法工程师",
+    "company_type": "大厂",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "深度学习",
+      "PyTorch",
+      "Transformer"
+    ],
+    "preferred_skills": [
+      "LLM",
+      "模型微调",
+      "Hugging Face",
+      "Linux"
+    ],
+    "min_education": "硕士",
+    "min_experience": 1,
+    "description": "负责智能客服与文本理解方向的算法研发：意图识别、实体抽取、文本分类模型的迭代优化；参与大模型微调（SFT/LoRA）与效果评测。要求熟悉 Transformer 架构与主流预训练模型，具备扎实的 NLP 基础与工程实现能力。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_005",
+    "title": "机器学习工程师",
+    "company_type": "国企",
+    "required_skills": [
+      "Python",
+      "机器学习",
+      "SQL",
+      "数据分析",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "Scikit-learn",
+      "XGBoost",
+      "Docker",
+      "风控建模"
+    ],
+    "min_education": "本科",
+    "min_experience": 1,
+    "description": "负责金融风控与经营分析场景的建模工作：基于结构化数据构建分类与预测模型；输出特征重要性分析与模型报告，支持业务决策；维护模型上线后的监控与迭代。要求熟悉常用机器学习算法原理，熟练使用 SQL 取数与 Python 建模。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_006",
+    "title": "Python后端开发工程师",
+    "company_type": "创业公司",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "Redis",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Kubernetes",
+      "消息队列",
+      "微服务"
+    ],
+    "min_education": "本科",
+    "min_experience": 0,
+    "description": "负责 AI 产品后端服务开发：设计与实现 RESTful API，保障服务稳定性与性能；参与数据库设计、缓存策略与异步任务队列建设。接受优秀应届生，要求熟悉至少一种 Python Web 框架，理解常用数据结构与网络协议基础。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_007",
+    "title": "数据分析师",
+    "company_type": "国企",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "数据分析",
+      "Excel",
+      "数据可视化"
+    ],
+    "preferred_skills": [
+      "Pandas",
+      "Tableau",
+      "统计学",
+      "A/B测试"
+    ],
+    "min_education": "本科",
+    "min_experience": 0,
+    "description": "负责业务数据的日常监控与专题分析：搭建指标体系与报表看板；通过数据洞察定位业务问题并输出分析报告；支持运营活动的效果评估。接受应届生，要求 SQL 熟练，能用 Python 完成数据清洗与分析，具备良好的报告表达能力。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_008",
+    "title": "大模型算法工程师",
+    "company_type": "创业公司",
+    "required_skills": [
+      "Python",
+      "LLM",
+      "PyTorch",
+      "模型微调",
+      "深度学习"
+    ],
+    "preferred_skills": [
+      "RAG",
+      "LangChain",
+      "分布式训练",
+      "vLLM"
+    ],
+    "min_education": "硕士",
+    "min_experience": 1,
+    "description": "负责垂直领域大模型的训练与应用：数据清洗与指令数据构建；基于开源模型进行 SFT/LoRA 微调与对齐优化；搭建推理服务并优化吞吐与延迟。要求深入理解 Transformer 与主流开源大模型，有实际微调项目经验，熟悉 GPU 训练环境。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_009",
+    "title": "数据挖掘工程师",
+    "company_type": "大厂",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "机器学习",
+      "Spark",
+      "特征工程"
+    ],
+    "preferred_skills": [
+      "Hadoop",
+      "用户画像",
+      "XGBoost",
+      "Scala"
+    ],
+    "min_education": "本科",
+    "min_experience": 2,
+    "description": "负责用户增长方向的数据挖掘：构建用户画像与生命周期标签体系；挖掘高价值用户特征，支持精准营销与流失预警模型；处理亿级行为数据并保障离线任务稳定运行。要求熟悉分布式计算框架，有完整的挖掘项目落地经验。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "job_010",
+    "title": "初级Python开发工程师",
+    "company_type": "国企",
+    "required_skills": [
+      "Python",
+      "Git",
+      "SQL",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "Django",
+      "Flask",
+      "Docker",
+      "单元测试"
+    ],
+    "min_education": "本科",
+    "min_experience": 0,
+    "description": "负责内部信息化系统的开发与维护：参与需求分析、功能开发与缺陷修复；编写单元测试与技术文档；配合完成系统部署与日常运维。面向应届生与转行者，要求掌握 Python 基础语法与常用标准库，了解数据库基本操作，学习意愿强。",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_76afde94ea4a",
+    "title": "大模型应用工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "LangChain",
+      "SQL",
+      "Docker",
+      "LLM",
+      "RAG",
+      "Prompt Engineering",
+      "VectorDB"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责 LLM 应用开发：基于 LangChain 构建 RAG 问答链路，Prompt工程调优，Python 服务以 FastAPI 与 Docker 部署，熟悉向量数据库优先。",
+    "company": "深圳智谱未来科技有限公司",
+    "location": "深圳",
+    "salary": "25k-40k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_917ea26d6333",
+    "title": "计算机视觉算法工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "深度学习",
+      "计算机视觉",
+      "OpenCV",
+      "目标检测",
+      "模型部署",
+      "TensorRT"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 1.0,
+    "description": "负责工业质检目标检测算法：PyTorch 训练与调优，OpenCV 图像预处理，模型部署至边缘设备，熟悉 TensorRT 加速优先，深度学习基础扎实。",
+    "company": "杭州视界智能科技公司",
+    "location": "杭州",
+    "salary": "20k-35k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_265718fbbd75",
+    "title": "NLP算法工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "Transformer",
+      "LLM",
+      "自然语言处理",
+      "模型微调",
+      "Hugging Face"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 3.0,
+    "description": "负责文本理解与大模型微调：Transformer 架构、SFT/LoRA 微调、Hugging Face 生态，Python 工程能力强，有 NLP 落地项目经验。",
+    "company": "北京语义方舟信息技术有限公司",
+    "location": "北京",
+    "salary": "30k-50k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_e85400d44a30",
+    "title": "推荐算法工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "SQL",
+      "机器学习",
+      "深度学习",
+      "Spark",
+      "XGBoost",
+      "推荐系统",
+      "特征工程"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 3.0,
+    "description": "负责推荐系统召回与排序：机器学习建模、特征工程、Spark 大规模数据处理、SQL 取数分析，熟悉 XGBoost 与深度学习排序模型。",
+    "company": "上海流形网络科技有限公司",
+    "location": "上海",
+    "salary": "28k-45k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_de8e02a77342",
+    "title": "机器学习平台工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "FastAPI",
+      "Flask",
+      "机器学习",
+      "模型部署"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责机器学习平台建设：Python 后端、Docker 与 Kubernetes 容器编排、Linux 环境运维、模型部署与监控，熟悉 FastAPI 或 Flask。",
+    "company": "广州云枢数据科技有限公司",
+    "location": "广州",
+    "salary": "22k-38k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_df17aec6c35e",
+    "title": "数据分析师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "数据分析",
+      "数据可视化",
+      "Excel",
+      "统计学"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 0.0,
+    "description": "负责业务数据分析：SQL 熟练、Python Pandas 数据清洗、数据可视化报表搭建、Excel 透视分析，统计学基础，应届可投。",
+    "company": "成都锦数信息技术有限公司",
+    "location": "成都",
+    "salary": "12k-20k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_ee639b690d51",
+    "title": "AI产品经理",
+    "company_type": "未知",
+    "required_skills": [
+      "LLM",
+      "RAG",
+      "Prompt Engineering"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责大模型产品规划：理解 LLM 与 RAG 能力边界，撰写 PRD，跟进算法与工程团队交付，有 AI 产品或 Prompt工程 经验者优先。",
+    "company": "北京灵犀智能科技有限公司",
+    "location": "北京",
+    "salary": "20k-35k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_42b9953a90cb",
+    "title": "Python后端开发工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "TensorFlow",
+      "SQL",
+      "Docker",
+      "Git",
+      "FastAPI",
+      "RESTful API",
+      "Redis"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责 AI 服务后端：Python FastAPI 开发、MySQL 与 Redis、消息队列、Docker 部署、Git 协作，理解 RESTful API 设计规范。",
+    "company": "武汉江城云科技有限公司",
+    "location": "武汉",
+    "salary": "15k-25k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_b912c3ce2a80",
+    "title": "自动驾驶感知算法工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "CUDA",
+      "深度学习",
+      "计算机视觉",
+      "C++",
+      "目标检测"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 3.0,
+    "description": "负责自动驾驶感知：计算机视觉目标检测与分割、PyTorch 训练、CUDA 加速、C++ 工程化部署，深度学习功底扎实。",
+    "company": "苏州驰行智能科技有限公司",
+    "location": "苏州",
+    "salary": "30k-55k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_dc596073aa81",
+    "title": "AIGC算法工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "CUDA",
+      "Transformer",
+      "LLM",
+      "模型部署",
+      "分布式训练"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 1.0,
+    "description": "负责 AIGC 内容生成：扩散模型与 Transformer、PyTorch 训练微调、GPU 分布式训练、模型部署，熟悉 LLM 生态优先。",
+    "company": "南京墨韵智能科技有限公司",
+    "location": "南京",
+    "salary": "25k-42k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_9ad68cd8c67f",
+    "title": "知识图谱工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "LLM",
+      "RAG",
+      "自然语言处理"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责知识图谱构建与应用：NLP 实体抽取、SQL 与图数据库、Python 数据处理、RAG 检索增强，有 LLM 应用经验优先。",
+    "company": "西安图谱信息技术有限公司",
+    "location": "西安",
+    "salary": "16k-28k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_f3fd2fdfebba",
+    "title": "初级AI算法工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "Git",
+      "机器学习",
+      "深度学习"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 0.0,
+    "description": "面向应届生：Python 与深度学习基础、PyTorch 训练入门项目、机器学习课程基础、Git 协作，导师带教，成长空间大。",
+    "company": "长沙星算科技有限公司",
+    "location": "长沙",
+    "salary": "10k-18k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 02:20:45",
+    "industry": "AI"
+  },
+  {
+    "job_id": "crawl_13f95878c0f3",
+    "title": "执业律师",
+    "company_type": "未知",
+    "required_skills": [
+      "法律职业资格",
+      "合同审查",
+      "法律",
+      "沟通能力"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 1.0,
+    "description": "负责民商事诉讼与非诉业务：合同审查、法律意见书撰写、出庭应诉。要求通过法律职业资格考试，法学功底扎实，沟通能力强，有律所实习经验者优先。",
+    "company": "北京衡正律师事务所",
+    "location": "北京",
+    "salary": "15k-30k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "法律"
+  },
+  {
+    "job_id": "crawl_be9fec2523be",
+    "title": "内科医生",
+    "company_type": "未知",
+    "required_skills": [
+      "执业医师资格",
+      "临床医学"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 3.0,
+    "description": "负责内科门诊与住院诊疗：病史采集、诊断与治疗方案制定、病历书写。要求执业医师资格与规培证书，临床医学专业，有三甲医院工作经验者优先。",
+    "company": "上海仁济联合医院",
+    "location": "上海",
+    "salary": "20k-40k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "医疗"
+  },
+  {
+    "job_id": "crawl_47522a648f2e",
+    "title": "护士长",
+    "company_type": "未知",
+    "required_skills": [
+      "护理"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 3.0,
+    "description": "负责病区护理管理：护理排班、护理质量把控、患者沟通与带教。要求护士执业证书与护理专业背景，有临床护理管理经验。",
+    "company": "广州市康宁医院",
+    "location": "广州",
+    "salary": "10k-16k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "医疗"
+  },
+  {
+    "job_id": "crawl_a2e02418e305",
+    "title": "行政文员",
+    "company_type": "未知",
+    "required_skills": [
+      "Excel",
+      "Office",
+      "公文写作",
+      "沟通能力"
+    ],
+    "preferred_skills": [],
+    "min_education": "大专",
+    "min_experience": 0.0,
+    "description": "负责日常行政事务：公文写作、会议纪要、档案管理、Office 办公软件（Excel 与 PPT）熟练，做事细致，沟通能力好，应届可投。",
+    "company": "深圳市恒信实业有限公司",
+    "location": "深圳",
+    "salary": "5k-8k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "运营"
+  },
+  {
+    "job_id": "crawl_63bc5e38269c",
+    "title": "销售代表",
+    "company_type": "未知",
+    "required_skills": [
+      "销售",
+      "客户开发",
+      "商务谈判",
+      "CRM"
+    ],
+    "preferred_skills": [],
+    "min_education": "大专",
+    "min_experience": 1.0,
+    "description": "负责区域客户开发与销售目标达成：客户拜访、商务谈判、订单跟进、CRM 系统维护。要求销售经验，抗压能力强，有客户资源者优先。",
+    "company": "杭州云帆贸易有限公司",
+    "location": "杭州",
+    "salary": "8k-15k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "销售"
+  },
+  {
+    "job_id": "crawl_cd56ed9567e0",
+    "title": "大客户销售经理",
+    "company_type": "未知",
+    "required_skills": [
+      "销售",
+      "商务谈判",
+      "CRM"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 3.0,
+    "description": "负责大客户销售与关系维护：解决方案式销售、招投标、商务谈判、回款管理。要求 B 端销售经验与 CRM 使用经验，谈判能力强。",
+    "company": "北京中恒设备有限公司",
+    "location": "北京",
+    "salary": "15k-25k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "销售"
+  },
+  {
+    "job_id": "crawl_64b34253da90",
+    "title": "会计",
+    "company_type": "未知",
+    "required_skills": [
+      "Excel",
+      "财务会计",
+      "CPA",
+      "纳税申报",
+      "财务报表"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责全盘账务处理：财务会计核算、纳税申报、财务报表编制、费用审核。要求初级会计职称，熟悉财务软件与 Excel，有 CPA 科目通过者优先。",
+    "company": "成都信德财务咨询有限公司",
+    "location": "成都",
+    "salary": "7k-12k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "财务"
+  },
+  {
+    "job_id": "crawl_86428ff15797",
+    "title": "人力资源专员",
+    "company_type": "未知",
+    "required_skills": [
+      "人力资源",
+      "招聘",
+      "沟通能力"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责人力资源模块工作：招聘渠道维护、简历筛选与面试安排、员工关系与入离职办理。要求人力资源相关经验，亲和力与沟通能力好。",
+    "company": "武汉聚才企业管理有限公司",
+    "location": "武汉",
+    "salary": "6k-10k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "运营"
+  },
+  {
+    "job_id": "crawl_6a6092045629",
+    "title": "小学语文教师",
+    "company_type": "未知",
+    "required_skills": [
+      "教师资格证",
+      "教学"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责小学语文教学：备课与教学设计、课堂教学、作业批改与家校沟通。要求教师资格证，普通话二甲，有教学经验者优先。",
+    "company": "长沙市启明教育集团",
+    "location": "长沙",
+    "salary": "7k-12k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "教育"
+  },
+  {
+    "job_id": "crawl_0167edf73206",
+    "title": "市场营销专员",
+    "company_type": "未知",
+    "required_skills": [
+      "数据分析",
+      "市场营销",
+      "文案撰写"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责市场营销活动策划与执行：文案撰写、渠道投放、活动复盘、数据分析。要求 marketing 相关经验，文案功底好，熟悉新媒体传播。",
+    "company": "南京跃动文化传媒有限公司",
+    "location": "南京",
+    "salary": "8k-14k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "运营"
+  },
+  {
+    "job_id": "crawl_2203671e3be0",
+    "title": "新媒体运营",
+    "company_type": "未知",
+    "required_skills": [
+      "新媒体运营",
+      "文案撰写"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 0.0,
+    "description": "负责新媒体运营：公众号与短视频内容策划、文案撰写、粉丝互动、数据复盘。要求网感好、文案能力强，应届可投，有个人账号运营经验加分。",
+    "company": "西安曲江创意文化有限公司",
+    "location": "西安",
+    "salary": "6k-11k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "运营"
+  },
+  {
+    "job_id": "crawl_0bead2bd3e22",
+    "title": "客服专员",
+    "company_type": "未知",
+    "required_skills": [
+      "Office",
+      "客户服务"
+    ],
+    "preferred_skills": [],
+    "min_education": "大专",
+    "min_experience": 0.0,
+    "description": "负责在线客服与电话客服：客户咨询解答、投诉处理、工单流转。要求普通话标准、打字熟练、Office 基础操作，有客服经验者优先。",
+    "company": "郑州顺心服务有限公司",
+    "location": "郑州",
+    "salary": "4k-7k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "运营"
+  },
+  {
+    "job_id": "crawl_a0c159ea80b8",
+    "title": "财务分析师",
+    "company_type": "未知",
+    "required_skills": [
+      "SQL",
+      "数据分析",
+      "数据可视化",
+      "Excel",
+      "CPA",
+      "财务报表"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 1.0,
+    "description": "负责经营分析与预算管控：财务报表分析、Excel 建模、SQL 取数、数据可视化汇报。要求财务或统计背景，CPA 在读加分，数据分析能力强。",
+    "company": "苏州汇金投资管理有限公司",
+    "location": "苏州",
+    "salary": "12k-20k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "财务"
+  },
+  {
+    "job_id": "crawl_e6f1231c9e8f",
+    "title": "机械工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "CAD",
+      "机械设计"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责机械结构设计：CAD 与 SolidWorks 制图、公差配合、样机试制与量产导入。要求机械设计基础扎实，有制造业项目经验。",
+    "company": "东莞精工制造有限公司",
+    "location": "东莞",
+    "salary": "10k-18k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "制造"
+  },
+  {
+    "job_id": "crawl_8a33feee53d3",
+    "title": "电商运营",
+    "company_type": "未知",
+    "required_skills": [
+      "数据分析",
+      "Excel",
+      "销售",
+      "电商运营"
+    ],
+    "preferred_skills": [],
+    "min_education": "大专",
+    "min_experience": 1.0,
+    "description": "负责电商运营：店铺日常运营、活动策划、直播带货跟进、销售数据分析与 Excel 报表。要求电商平台运营经验，数据敏感度高。",
+    "company": "杭州好物优选电子商务有限公司",
+    "location": "杭州",
+    "salary": "8k-15k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 10:47:22",
+    "industry": "运营"
+  },
+  {
+    "job_id": "crawl_b5b896d9ad7b",
+    "title": "执业药师",
+    "company_type": "未知",
+    "required_skills": [],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责处方审核与用药指导：药品调剂、用药咨询、药品质量管理。要求执业药师证，药学专业背景，熟悉药品管理法规。",
+    "company": "重庆康泰大药房连锁有限公司",
+    "location": "重庆",
+    "salary": "8k-14k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "医疗"
+  },
+  {
+    "job_id": "crawl_66d6e9c61af3",
+    "title": "法务专员",
+    "company_type": "未知",
+    "required_skills": [
+      "法律职业资格",
+      "合同审查",
+      "法律",
+      "沟通能力"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责企业法律事务：合同审查与起草、法律风险评估、纠纷处理支持。要求法学专业，通过法律职业资格考试者优先，沟通能力好。",
+    "company": "深圳市启航科技有限公司",
+    "location": "深圳",
+    "salary": "10k-18k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "法律"
+  },
+  {
+    "job_id": "crawl_32467e7cf4ae",
+    "title": "合规经理",
+    "company_type": "未知",
+    "required_skills": [
+      "法律职业资格",
+      "法律"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 3.0,
+    "description": "负责金融业务合规管理：监管政策解读、合规审查、内控体系建设。要求法律职业资格或合规经验，熟悉金融监管框架。",
+    "company": "上海汇丰达金融信息服务有限公司",
+    "location": "上海",
+    "salary": "20k-35k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "法律"
+  },
+  {
+    "job_id": "crawl_7e7c8f06b948",
+    "title": "投资分析师",
+    "company_type": "未知",
+    "required_skills": [
+      "数据分析"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 1.0,
+    "description": "负责一级市场投资分析：行业研究、财务建模、尽职调查、投资报告撰写。要求 CFA 一级以上，金融或财务背景，数据分析能力强。",
+    "company": "北京磐石资本管理有限公司",
+    "location": "北京",
+    "salary": "25k-45k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "金融"
+  },
+  {
+    "job_id": "crawl_5540620611b5",
+    "title": "风控经理",
+    "company_type": "未知",
+    "required_skills": [
+      "SQL",
+      "机器学习",
+      "数据分析",
+      "风控建模"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 3.0,
+    "description": "负责信贷风控体系：风控建模、贷前审查、贷后监控、SQL 数据分析。要求 FRM 或风控经验，熟悉机器学习建模者优先。",
+    "company": "广州安盈小额贷款有限公司",
+    "location": "广州",
+    "salary": "18k-30k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "金融"
+  },
+  {
+    "job_id": "crawl_7e9cf8baf084",
+    "title": "行业研究员",
+    "company_type": "未知",
+    "required_skills": [],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 1.0,
+    "description": "负责 TMT 行业研究：上市公司调研、深度报告撰写、财务分析与估值建模。要求证券从业资格，CFA 在读加分，逻辑与写作能力强。",
+    "company": "深圳前海证券研究所",
+    "location": "深圳",
+    "salary": "20k-38k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "金融"
+  },
+  {
+    "job_id": "crawl_1d4f8074cb63",
+    "title": "课程设计师",
+    "company_type": "未知",
+    "required_skills": [
+      "教师资格证",
+      "教学"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责 K12 课程设计：教学大纲研发、课件制作、教学效果评估。要求教师资格证与教学设计经验，熟悉学科知识体系。",
+    "company": "北京学而优教育科技有限公司",
+    "location": "北京",
+    "salary": "10k-18k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "教育"
+  },
+  {
+    "job_id": "crawl_a0a0d1305781",
+    "title": "教研员",
+    "company_type": "未知",
+    "required_skills": [
+      "教师资格证",
+      "教学"
+    ],
+    "preferred_skills": [],
+    "min_education": "硕士",
+    "min_experience": 3.0,
+    "description": "负责学科教研：课程体系搭建、教师培训、命题研究、教学质量分析。要求教师资格证与一线教学经验，教育学背景优先。",
+    "company": "杭州市文澜教育研究院",
+    "location": "杭州",
+    "salary": "12k-20k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "教育"
+  },
+  {
+    "job_id": "crawl_af78b00068bb",
+    "title": "工艺工程师",
+    "company_type": "未知",
+    "required_skills": [],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责生产工艺优化：工艺参数调试、良率提升、SOP 编制、产线异常分析。要求制造业工艺经验，熟悉六西格玛方法者优先。",
+    "company": "佛山精密陶瓷制造有限公司",
+    "location": "佛山",
+    "salary": "10k-17k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "制造"
+  },
+  {
+    "job_id": "crawl_619ff739d42e",
+    "title": "质量工程师",
+    "company_type": "未知",
+    "required_skills": [
+      "数据分析"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责质量管理：来料与过程检验、质量数据分析、供应商质量改善、六西格玛项目推进。要求机械或质量工程背景。",
+    "company": "宁波海天精工有限公司",
+    "location": "宁波",
+    "salary": "9k-16k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "制造"
+  },
+  {
+    "job_id": "crawl_9eef7042d14e",
+    "title": "渠道经理",
+    "company_type": "未知",
+    "required_skills": [
+      "销售",
+      "商务谈判",
+      "CRM"
+    ],
+    "preferred_skills": [],
+    "min_education": "大专",
+    "min_experience": 3.0,
+    "description": "负责渠道拓展与管理：经销商开发与维护、渠道政策制定、销售目标达成、商务谈判。要求渠道销售经验与 CRM 使用经验。",
+    "company": "成都西南商贸有限公司",
+    "location": "成都",
+    "salary": "12k-22k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "销售"
+  },
+  {
+    "job_id": "crawl_4ef2a2904717",
+    "title": "UI设计师",
+    "company_type": "未知",
+    "required_skills": [],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责产品 UI 设计：界面视觉设计、设计规范维护、Figma 组件库建设。要求作品集优秀，熟练 Photoshop 与 Figma，审美在线。",
+    "company": "杭州像素科技有限公司",
+    "location": "杭州",
+    "salary": "12k-22k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "设计"
+  },
+  {
+    "job_id": "crawl_f7b17b7a262a",
+    "title": "平面设计师",
+    "company_type": "未知",
+    "required_skills": [],
+    "preferred_skills": [],
+    "min_education": "大专",
+    "min_experience": 1.0,
+    "description": "负责品牌平面设计：海报、画册、电商视觉、活动物料。要求熟练 Photoshop 与 Illustrator，作品集丰富，创意能力强。",
+    "company": "广州视觉传媒有限公司",
+    "location": "广州",
+    "salary": "8k-15k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "设计"
+  },
+  {
+    "job_id": "crawl_3550f9118e11",
+    "title": "交互设计师",
+    "company_type": "未知",
+    "required_skills": [],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责产品交互设计：用户流程梳理、原型设计、可用性测试、Figma 与 Sketch 协作。要求交互作品集与用户研究经验。",
+    "company": "上海体验设计咨询有限公司",
+    "location": "上海",
+    "salary": "15k-28k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "设计"
+  },
+  {
+    "job_id": "crawl_b5b8d180c85a",
+    "title": "审计师",
+    "company_type": "未知",
+    "required_skills": [
+      "财务会计",
+      "CPA",
+      "财务报表"
+    ],
+    "preferred_skills": [],
+    "min_education": "本科",
+    "min_experience": 1.0,
+    "description": "负责年报审计与专项审计：审计程序执行、底稿编制、财务报表核查。要求 CPA 通过两科以上，财务会计功底扎实，能出差。",
+    "company": "天健会计师事务所杭州分所",
+    "location": "杭州",
+    "salary": "10k-18k",
+    "source": "csv_import",
+    "crawled_at": "2026-12-03 11:04:06",
+    "industry": "财务"
+  }
+]

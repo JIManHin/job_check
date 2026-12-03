@@ -1,0 +1,173 @@
+{
+  "AI": {
+    "display_name": "人工智能",
+    "icon": "🤖",
+    "description": "算法与 AI 应用研发，技能迭代快，看重实战项目与工程能力。",
+    "skill_categories": ["编程语言", "深度学习框架", "大模型技术", "工程部署"],
+    "weights": {"skill": 0.55, "edu": 0.25, "exp": 0.20},
+    "min_edu": "本科",
+    "certifications": [],
+    "license_required": false,
+    "license_names": [],
+    "typical_roles": ["算法工程师", "大模型应用工程师", "机器学习工程师"],
+    "learning_resources": {
+      "Python": "LeetCode + 官方文档",
+      "PyTorch": "PyTorch 官方教程 + GitHub 开源项目",
+      "LLM": "HuggingFace 课程 + OpenAI Cookbook",
+      "RAG": "LangChain + Chroma/Milvus 教程"
+    }
+  },
+  "医疗": {
+    "display_name": "医疗健康",
+    "icon": "🏥",
+    "description": "持证上岗行业，学历与执业资格是硬门槛，临床经验决定发展上限。",
+    "skill_categories": ["临床诊疗", "护理", "执业资格", "医学知识"],
+    "weights": {"skill": 0.40, "edu": 0.35, "exp": 0.25},
+    "min_edu": "本科",
+    "certifications": ["执业医师资格证", "护士执业证", "执业药师证"],
+    "license_required": true,
+    "license_names": ["执业医师资格证", "护士执业证", "执业药师证"],
+    "typical_roles": ["内科医生", "护士长", "药剂师"],
+    "learning_resources": {
+      "执业医师资格": "国家医学考试网 + 规培教材",
+      "临床医学": "临床指南 + 三甲医院进修",
+      "护理": "护理学教材 + 执业资格考试题库"
+    }
+  },
+  "法律": {
+    "display_name": "法律服务",
+    "icon": "⚖️",
+    "description": "持证上岗行业，法律职业资格证是执业前提，文书与庭审能力并重。",
+    "skill_categories": ["诉讼实务", "非诉业务", "法律文书", "执业资格"],
+    "weights": {"skill": 0.45, "edu": 0.30, "exp": 0.25},
+    "min_edu": "本科",
+    "certifications": ["法律职业资格证"],
+    "license_required": true,
+    "license_names": ["法律职业资格证"],
+    "typical_roles": ["执业律师", "法务专员", "合规经理"],
+    "learning_resources": {
+      "法律职业资格": "司法部法考大纲 + 法考培训机构课程",
+      "合同审查": "合同范本库 + 实务案例研习",
+      "法律": "法学教材 + 裁判文书网案例研读"
+    }
+  },
+  "金融": {
+    "display_name": "金融投资",
+    "icon": "🏦",
+    "description": "证书含金量高（CFA/CPA/FRM），看重分析能力与合规意识。",
+    "skill_categories": ["投资分析", "风险管理", "金融建模", "从业资格"],
+    "weights": {"skill": 0.45, "edu": 0.30, "exp": 0.25},
+    "min_edu": "本科",
+    "certifications": ["CFA", "CPA", "FRM", "证券从业资格"],
+    "license_required": false,
+    "license_names": [],
+    "typical_roles": ["投资分析师", "风控经理", "行业研究员"],
+    "learning_resources": {
+      "CFA": "CFA Institute 官方教材 + 题库",
+      "证券从业资格": "证券业协会考试大纲 + 题库",
+      "金融建模": "Excel 建模课程 + 券商研报复现"
+    }
+  },
+  "教育": {
+    "display_name": "教育培训",
+    "icon": "📚",
+    "description": "教师资格证是准入条件，学历权重高，教学能力靠课堂实战积累。",
+    "skill_categories": ["教学设计", "课堂管理", "学科知识", "教师资格"],
+    "weights": {"skill": 0.40, "edu": 0.35, "exp": 0.25},
+    "min_edu": "本科",
+    "certifications": ["教师资格证"],
+    "license_required": true,
+    "license_names": ["教师资格证"],
+    "typical_roles": ["学科教师", "教研员", "课程设计师"],
+    "learning_resources": {
+      "教师资格证": "中小学教师资格考试网 + 教育学心理学教材",
+      "教学": "优质课例观摩 + 教学设计工作坊"
+    }
+  },
+  "制造": {
+    "display_name": "智能制造",
+    "icon": "🏭",
+    "description": "经验权重高，图纸与工艺能力靠项目打磨，软件工具是基本功。",
+    "skill_categories": ["机械设计", "工艺工程", "制图软件", "质量管理"],
+    "weights": {"skill": 0.45, "edu": 0.25, "exp": 0.30},
+    "min_edu": "本科",
+    "certifications": ["CAD", "SolidWorks", "六西格玛"],
+    "license_required": false,
+    "license_names": [],
+    "typical_roles": ["机械工程师", "工艺工程师", "质量工程师"],
+    "learning_resources": {
+      "CAD": "AutoCAD 官方教程 + 机械制图习题",
+      "机械设计": "机械设计手册 + 课程设计实战",
+      "六西格玛": "绿带认证课程 + 质量案例分析"
+    }
+  },
+  "销售": {
+    "display_name": "销售商务",
+    "icon": "🤝",
+    "description": "经验权重最高（0.40），学历门槛最低，业绩与客户资源是硬通货。",
+    "skill_categories": ["客户开发", "商务谈判", "大客户管理", "CRM 工具"],
+    "weights": {"skill": 0.45, "edu": 0.15, "exp": 0.40},
+    "min_edu": "大专",
+    "certifications": [],
+    "license_required": false,
+    "license_names": [],
+    "typical_roles": ["销售代表", "大客户销售经理", "渠道经理"],
+    "learning_resources": {
+      "销售": "SPIN 销售方法论 + 实战复盘",
+      "商务谈判": "谈判力课程 + 案例演练",
+      "CRM": "Salesforce/纷享销客官方教程"
+    }
+  },
+  "设计": {
+    "display_name": "创意设计",
+    "icon": "🎨",
+    "description": "作品集权重高，工具熟练度是基础，审美与创意靠项目积累。",
+    "skill_categories": ["视觉设计", "交互设计", "设计工具", "作品集"],
+    "weights": {"skill": 0.55, "edu": 0.20, "exp": 0.25},
+    "min_edu": "大专",
+    "certifications": ["Photoshop", "Figma", "Sketch"],
+    "license_required": false,
+    "license_names": [],
+    "typical_roles": ["UI设计师", "平面设计师", "交互设计师"],
+    "learning_resources": {
+      "Photoshop": "Adobe 官方教程 + 站酷临摹练习",
+      "Figma": "Figma 官方文档 + 社区开源文件",
+      "作品集": "Behance/站酷优秀案例拆解 + 完整项目复盘"
+    }
+  },
+  "财务": {
+    "display_name": "财务审计",
+    "icon": "🧾",
+    "description": "证书体系成熟（CPA/ACCA/职称），严谨性与合规经验并重。",
+    "skill_categories": ["会计核算", "税务", "财务分析", "审计"],
+    "weights": {"skill": 0.45, "edu": 0.30, "exp": 0.25},
+    "min_edu": "本科",
+    "certifications": ["CPA", "ACCA", "中级会计职称"],
+    "license_required": false,
+    "license_names": [],
+    "typical_roles": ["会计", "财务分析师", "审计师"],
+    "learning_resources": {
+      "CPA": "中注协官方教材 + 网课",
+      "财务会计": "会计准则原文 + 全盘账实操",
+      "纳税申报": "税务局操作指引 + 报税实操课程"
+    }
+  },
+  "运营": {
+    "display_name": "运营职能",
+    "icon": "📣",
+    "description": "经验权重 0.35，技能偏数据分析 + 内容策划，覆盖市场/新媒体/电商/职能。",
+    "skill_categories": ["数据分析", "内容策划", "活动运营", "办公职能"],
+    "weights": {"skill": 0.45, "edu": 0.20, "exp": 0.35},
+    "min_edu": "大专",
+    "certifications": [],
+    "license_required": false,
+    "license_names": [],
+    "typical_roles": ["新媒体运营", "电商运营", "行政文员", "人力资源专员"],
+    "learning_resources": {
+      "新媒体运营": "公众号/短视频平台官方学院 + 爆款拆解",
+      "文案撰写": "文案训练手册 + 优秀案例仿写",
+      "Office": "微软官方教程 + 办公自动化实战",
+      "数据分析": "Excel 函数与透视表 + SQL 入门"
+    }
+  }
+}
